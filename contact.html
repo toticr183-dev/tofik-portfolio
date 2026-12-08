@@ -3,14 +3,14 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Contact | Tofik</title>
+    <title>Contact | Tofik Web Developer</title>
     <link rel="stylesheet" href="style.css">
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;500;700&display=swap" rel="stylesheet">
 </head>
 <body>
-
     <nav class="navbar">
         <div class="logo">Tofik.dev</div>
+        <div class="menu-toggle" id="mobile-menu"><span class="bar"></span><span class="bar"></span><span class="bar"></span></div>
         <ul class="nav-links">
             <li><a href="index.html">Home</a></li>
             <li><a href="portfolio.html">Portfolio</a></li>
@@ -20,44 +20,31 @@
         </ul>
     </nav>
 
-    <header class="page-header">
+    <div class="page-header">
         <h1>Let's Talk</h1>
         <p>Ready to transform your business online? Send me a message.</p>
-    </header>
+    </div>
 
-    <section class="contact-container">
-        <div class="contact-info">
-            <h3>Contact Information</h3>
-            <p>📍 Addis Ababa, Ethiopia 🇪🇹</p>
-            <p>📱 Phone/Telegram: <a href="https://t.me/YOUR_TELEGRAM_USERNAME" target="_blank">+251 786660454</a></p>
-            <p>📧 Email: <a href="mailto:toticr183@gmail.com">toticr183@gmail.com</a></p>
-            <p style="margin-top: 20px; font-size: 14px; color: #666;">Response within 24 hours.</p>
+    <section class="container contact-grid">
+        <div class="contact-box">
+            <h3>Contact Info</h3>
+            <p style="margin-bottom: 15px;">📍 Addis Ababa, Ethiopia 🇪🇹</p>
+            <p style="margin-bottom: 15px;">📱 Phone/Telegram: <a href="https://t.me/YOUR_TELEGRAM">+251 786660454</a></p>
+            <p style="margin-bottom: 15px;">📧 Email: <a href="mailto:toticr183@gmail.com">toticr183@gmail.com</a></p>
         </div>
-
-        <!-- IMPORTANT: You need to link this to Formspree.io to make it work! -->
-        <div class="contact-form">
+        <div class="contact-box">
             <h3>Request Free Mockup</h3>
+            <!-- PUT YOUR FORMSPREE LINK HERE -->
             <form action="https://formspree.io/f/YOUR_FORMSPREE_ID" method="POST">
-                <div class="input-group">
-                    <label>Name</label>
-                    <input type="text" name="name" required placeholder="Your Name">
-                </div>
-                <div class="input-group">
-                    <label>Email</label>
-                    <input type="email" name="email" required placeholder="Your Email">
-                </div>
-                <div class="input-group">
-                    <label>Project Details</label>
-                    <textarea name="message" rows="4" required placeholder="What do you need?"></textarea>
-                </div>
-                <button type="submit" class="btn-primary" style="width: 100%; cursor: pointer; border: none; padding: 15px;">Send Message</button>
+                <div class="input-group"><label>Name</label><input type="text" name="name" required></div>
+                <div class="input-group"><label>Email</label><input type="email" name="email" required></div>
+                <div class="input-group"><label>Project Details</label><textarea name="message" rows="4" required></textarea></div>
+                <button type="submit" class="btn-primary" style="width: 100%;">Send Message</button>
             </form>
         </div>
     </section>
 
-    <footer>
-        <p>© 2024 Tofik. Building Ethiopia's Digital Future. 🇪🇹</p>
-    </footer>
-
+    <footer><p>© 2024 Tofik. Building Ethiopia's Digital Future. 🇪🇹</p></footer>
+    <script src="script.js"></script>
 </body>
 </html>
